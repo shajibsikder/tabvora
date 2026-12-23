@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 # Tabvora – Smart Tab & Browser Productivity Dashboard
 
